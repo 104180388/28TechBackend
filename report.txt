@@ -1,0 +1,6 @@
+Bai 18:
+- Khoi tao nodejs, tai ve express.js, pug
+- Import boostrap
+
+Bai 19:
+- Pug: template inheritance, include, mixin

@@ -1,0 +1,24 @@
+{
+  "name": "28techbackend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/104180388/28TechBackend.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/104180388/28TechBackend/issues"
+  },
+  "homepage": "https://github.com/104180388/28TechBackend#readme",
+  "dependencies": {
+    "express": "^5.1.0",
+    "json-server": "^1.0.0-beta.3",
+    "pug": "^3.0.3"
+  }
+}
