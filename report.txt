@@ -4,3 +4,7 @@ Bai 18:
 
 Bai 19:
 - Pug: template inheritance, include, mixin
+
+Bai 20:
+- Mongoose
+- Router
