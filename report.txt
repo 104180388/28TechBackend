@@ -8,3 +8,6 @@ Bai 19:
 Bai 20:
 - Mongoose
 - Router
+
+Bai 21:
+- Controller,router,model
